@@ -9,7 +9,7 @@ Sorry, it is not available on Chrome Web Store yet.
 
 ### From Firefox Add-ons
 
-Download the extension from [Firefox Add-ons](https://addons.mozilla.org/mute-spotify-ads). After installation, the extension will automatically mute Spotify tabs when advertisements play and unmute them when the song resumes.
+Download the extension from [Firefox Add-ons](https://addons.mozilla.org/addon/mute-spotify-ads-for-firefox). After installation, the extension will automatically mute Spotify tabs when advertisements play and unmute them when the song resumes.
 
 ### Manual Installation
 
