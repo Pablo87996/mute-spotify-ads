@@ -1,7 +1,7 @@
 {
     "manifest_version": 3,
     "name": "Mute Spotify Ads",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Mute Spotify tabs while playing advertisements.",
     "developer": {
         "name": "Pablo87996",
